@@ -11,7 +11,7 @@ Projeto piloto em Python + Django, em um condomínio de teste.
 Identidade visual pronta. O sistema ainda está no começo: por enquanto só existe a estrutura do projeto Django.
 
 - Decisões do projeto: [docs/decisoes.md](docs/decisoes.md)
-- Onde estamos e próximos passos: [docs/handoff.md](docs/handoff.md)
+- Onde estamos e próximos passos: [docs/HANDOFF.md](docs/HANDOFF.md)
 - Marca (logos, manual, cores): [docs/marca/](docs/marca/LEIA-ME.md)
 
 ## Como rodar

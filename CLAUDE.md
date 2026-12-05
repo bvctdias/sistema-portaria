@@ -15,5 +15,5 @@ O dono do projeto está começando com Django: explique decisões técnicas de f
 ## Leia antes de mudar algo grande
 
 - [docs/decisoes.md](docs/decisoes.md): decisões D1–D11. Não reabra sem perguntar.
-- [docs/handoff.md](docs/handoff.md): onde estamos, próximos passos e pendências.
+- [docs/HANDOFF.md](docs/HANDOFF.md): onde estamos, próximos passos e pendências.
 - [docs/marca/LEIA-ME.md](docs/marca/LEIA-ME.md): uso dos logos.
