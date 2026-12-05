@@ -1,0 +1,60 @@
+/* Pode Buscar — variáveis da marca (manual v1.0, dez/2026)
+   Use no template base do Django: {% static 'css/pode-buscar.css' %} */
+
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap");
+
+:root {
+  /* Principais */
+  --pb-laranja: #E8590C;          /* ícones, botão principal, destaques (não usar em texto pequeno) */
+  --pb-tinta: #18181B;            /* logotipo, títulos, textos */
+  --pb-areia: #F4F2EE;            /* fundo das telas */
+
+  /* Apoio */
+  --pb-laranja-escuro: #C2410C;   /* links e textos em laranja (contraste 5,2:1 no branco) */
+  --pb-laranja-claro: #F97316;    /* o "ok" no logo negativo */
+  --pb-cinza-texto: #52525B;      /* textos secundários */
+  --pb-cinza-linha: #D4D4D8;      /* bordas e divisórias */
+  --pb-branco: #FFFFFF;           /* cartões e campos */
+
+  /* Status das encomendas (sempre junto com texto ou ícone) */
+  --pb-aguardando: #E8590C;
+  --pb-aguardando-fundo: #FFEDD5;
+  --pb-aguardando-texto: #C2410C;
+  --pb-parada: #B45309;
+  --pb-parada-fundo: #FEF3C7;
+  --pb-parada-texto: #92400E;
+  --pb-retirada: #15803D;
+  --pb-retirada-fundo: #DCFCE7;
+  --pb-erro: #B91C1C;
+  --pb-info: #1D4ED8;
+
+  /* Tipografia */
+  --pb-fonte: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --pb-titulo-1: 800 32px/40px var(--pb-fonte);
+  --pb-titulo-2: 800 24px/32px var(--pb-fonte);
+  --pb-subtitulo: 700 18px/26px var(--pb-fonte);
+  --pb-texto: 400 16px/26px var(--pb-fonte);
+  --pb-pequeno: 500 13px/20px var(--pb-fonte);
+  --pb-codigo: 700 28px/36px var(--pb-fonte);
+
+  /* Formas */
+  --pb-raio-cartao: 14px;
+  --pb-raio-botao: 12px;
+  --pb-altura-botao: 48px;        /* área de toque confortável no celular */
+}
+
+body { font-family: var(--pb-fonte); color: var(--pb-tinta); background: var(--pb-areia); }
+a { color: var(--pb-laranja-escuro); }
+
+.pb-botao {
+  height: var(--pb-altura-botao); padding: 0 20px; border: 0; border-radius: var(--pb-raio-botao);
+  background: var(--pb-laranja); color: var(--pb-branco); font: 800 16px var(--pb-fonte); cursor: pointer;
+}
+.pb-botao--secundario { background: var(--pb-tinta); }
+
+.pb-status { display: inline-block; padding: 5px 10px; border-radius: 99px; font: 700 12px var(--pb-fonte); }
+.pb-status--aguardando { background: var(--pb-aguardando-fundo); color: var(--pb-aguardando-texto); }
+.pb-status--parada { background: var(--pb-parada-fundo); color: var(--pb-parada-texto); }
+.pb-status--retirada { background: var(--pb-retirada-fundo); color: var(--pb-retirada); }
+
+.pb-codigo { font: var(--pb-codigo); letter-spacing: 0.12em; font-variant-numeric: tabular-nums; }
